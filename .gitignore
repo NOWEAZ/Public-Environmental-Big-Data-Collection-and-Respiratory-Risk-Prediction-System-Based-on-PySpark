@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Virtual Environments & Local Tools
+.venv/
+venv/
+.tools/
+
+# Data, Models & Outputs
+data/raw/
+data/processed/
+data/models/
+outputs/*
+!outputs/charts/
+outputs/charts/*
+!outputs/charts/*.png
+
+# Python Cache & Test Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Spark & Derby Artifacts
+spark-warehouse/
+derby.log
+metastore_db/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
